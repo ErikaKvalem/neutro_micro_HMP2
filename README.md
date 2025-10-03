@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Finding the link between neutrophil abundance with microbiota composition and activity
+Finding the link between neutrophil abundance with microbiota composition and activity in IBD
 
 ## Authors
 
